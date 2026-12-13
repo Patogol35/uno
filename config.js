@@ -1,5 +1,5 @@
 const config = {
-  API_URL: "https://TU-BACKEND.onrender.com",
-};
+  API_URL: 'https://linuxback.onrender.com/api'
+}
 
-export default config;
+export default config
